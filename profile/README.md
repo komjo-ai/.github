@@ -1,3 +1,3 @@
-# Pixiray
+# komjo.ai
 
-Welcome to the site of Pixiray.
+Welcome to the site of komjo.
